@@ -1,0 +1,37 @@
+{
+  "categorias": [
+    {
+      "nombre": "Pizzas",
+      "items": [
+        { "id": "PZ-001", "nombre": "Pizza Margherita", "descripcion": "Salsa de tomate, mozzarella fresca y albahaca", "precio": 89.00, "disponible": true, "ingredientes": ["masa", "salsa de tomate", "mozzarella", "albahaca"] },
+        { "id": "PZ-002", "nombre": "Pizza Pepperoni", "descripcion": "Salsa de tomate, mozzarella y pepperoni", "precio": 99.00, "disponible": true, "ingredientes": ["masa", "salsa de tomate", "mozzarella", "pepperoni"] },
+        { "id": "PZ-003", "nombre": "Pizza Hawaiana", "descripcion": "Salsa de tomate, mozzarella, jamón y piña", "precio": 109.00, "disponible": true, "ingredientes": ["masa", "salsa de tomate", "mozzarella", "jamon", "pina"] },
+        { "id": "PZ-004", "nombre": "Pizza Vegetariana", "descripcion": "Salsa de tomate, mozzarella, pimiento, cebolla, champiñones y aceitunas", "precio": 105.00, "disponible": true, "ingredientes": ["masa", "salsa de tomate", "mozzarella", "pimiento", "cebolla", "champinones", "aceitunas"] }
+      ]
+    },
+    {
+      "nombre": "Hamburguesas",
+      "items": [
+        { "id": "HB-001", "nombre": "Hamburguesa Clásica", "descripcion": "Carne de res 200g, lechuga, tomate y cebolla", "precio": 75.00, "disponible": true, "ingredientes": ["pan", "carne de res", "lechuga", "tomate", "cebolla"] },
+        { "id": "HB-002", "nombre": "Hamburguesa con Queso", "descripcion": "Carne de res 200g, queso amarillo, lechuga y tomate", "precio": 85.00, "disponible": true, "ingredientes": ["pan", "carne de res", "queso amarillo", "lechuga", "tomate"] },
+        { "id": "HB-003", "nombre": "Hamburguesa BBQ", "descripcion": "Carne de res 200g, cebolla caramelizada, tocino y salsa BBQ", "precio": 99.00, "disponible": true, "ingredientes": ["pan", "carne de res", "cebolla caramelizada", "tocino", "salsa bbq"] }
+      ]
+    },
+    {
+      "nombre": "Bebidas",
+      "items": [
+        { "id": "BD-001", "nombre": "Coca Cola 500ml", "descripcion": "Refresco de cola 500ml", "precio": 25.00, "disponible": true, "ingredientes": [] },
+        { "id": "BD-002", "nombre": "Agua Natural 500ml", "descripcion": "Agua purificada 500ml", "precio": 15.00, "disponible": true, "ingredientes": [] },
+        { "id": "BD-003", "nombre": "Jugo de Naranja Natural", "descripcion": "Jugo de naranja recién exprimido 400ml", "precio": 35.00, "disponible": true, "ingredientes": ["naranja"] }
+      ]
+    },
+    {
+      "nombre": "Complementos",
+      "items": [
+        { "id": "CP-001", "nombre": "Papas Fritas", "descripcion": "Papas fritas crujientes", "precio": 39.00, "disponible": true, "ingredientes": ["papa", "sal"] },
+        { "id": "CP-002", "nombre": "Aros de Cebolla", "descripcion": "Aros de cebolla empanizados", "precio": 45.00, "disponible": true, "ingredientes": ["cebolla", "empanizador"] },
+        { "id": "CP-003", "nombre": "Alitas de Pollo (6 pz)", "descripcion": "Alitas de pollo con salsa BBQ", "precio": 69.00, "disponible": true, "ingredientes": ["alitas de pollo", "salsa bbq"] }
+      ]
+    }
+  ]
+}
